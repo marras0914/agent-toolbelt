@@ -204,3 +204,7 @@ From the agent's perspective nothing changes — same tools, same schemas. Free 
 ## License
 
 MIT
+
+---
+
+Built by [Marco Arras](https://marcoarras.com) · Dallas Fort Worth · [Elephant Tortoise LLC](https://marcoarras.com)
